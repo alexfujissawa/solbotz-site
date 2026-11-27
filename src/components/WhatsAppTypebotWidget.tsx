@@ -1,25 +1,50 @@
 import React, { useState } from 'react';
+import { Standard } from '@typebot.io/react';
 
 interface Props {
   whatsappNumber?: string;
   typebotUrl?: string;
+  typebotId?: string;
+  typebotApiHost?: string;
   defaultMessage?: string;
 }
 
+function extractTypebotSlug(url: string): string {
+  if (!url) return '';
+  try {
+    const parsed = new URL(url);
+    return parsed.pathname.replace(/^\/+|\/+$/g, '');
+  } catch {
+    return url.replace(/^\/+|\/+$/g, '');
+  }
+}
+
 /**
- * Floating SolBotz support widget. Renders the embedded Typebot qualification
- * chat when `typebotUrl` is configured, falling back to direct WhatsApp handoff otherwise.
+ * Floating SolBotz support widget. Renders the Typebot qualification flow in
+ * Shadow DOM via `@typebot.io/react` when configured, falling back to WhatsApp otherwise.
  */
 export default function WhatsAppTypebotWidget({
   whatsappNumber = '819081860693',
   typebotUrl = '',
+  typebotId = '',
+  typebotApiHost = '',
   defaultMessage = 'Olá! Na SolBotz, vocês aplicam IA e automação para eliminar gargalos e devolver tempo e lucro para o empresário. Gostaria de entender: como vocês podem automatizar e otimizar os processos da minha empresa hoje?',
 }: Props) {
   const [isOpen, setIsOpen] = useState(false);
+  const [hasOpened, setHasOpened] = useState(false);
 
-  const hasTypebot = Boolean(typebotUrl.trim());
+  const resolvedTypebotId = typebotId.trim() || extractTypebotSlug(typebotUrl.trim());
+  const hasTypebot = Boolean(resolvedTypebotId);
   const encodedMessage = encodeURIComponent(defaultMessage);
   const whatsappLink = `https://wa.me/${whatsappNumber.replace(/\D/g, '')}?text=${encodedMessage}`;
+
+  const toggleWidget = () => {
+    setIsOpen((prev) => {
+      const next = !prev;
+      if (next) setHasOpened(true);
+      return next;
+    });
+  };
 
   const buttonClasses = hasTypebot
     ? 'group relative flex items-center justify-center w-14 h-14 rounded-full bg-[#0F1E3D] hover:bg-[#1D4ED8] border border-[#38BDF8]/50 text-[#38BDF8] shadow-[0_0_30px_rgba(56,189,248,0.28)] hover:shadow-[0_0_40px_rgba(56,189,248,0.45)] transition-all duration-300 hover:scale-110 focus:outline-none'
@@ -27,8 +52,14 @@ export default function WhatsAppTypebotWidget({
 
   return (
     <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end">
-      {isOpen && hasTypebot && (
-        <div className="mb-4 w-[calc(100vw-2rem)] sm:w-[400px] rounded-2xl bg-[#070E1D] border border-[#1E3A5F] shadow-[0_20px_50px_rgba(0,0,0,0.85)] overflow-hidden text-white">
+      {hasTypebot && hasOpened && (
+        <div
+          className={
+            isOpen
+              ? 'mb-4 w-[calc(100vw-2rem)] sm:w-[400px] rounded-2xl bg-[#070E1D] border border-[#1E3A5F] shadow-[0_20px_50px_rgba(0,0,0,0.85)] overflow-hidden text-white'
+              : 'hidden'
+          }
+        >
           <div className="px-4 py-3 bg-[#0F1E3D] border-b border-[#1E3A5F] flex items-center justify-between">
             <div className="flex items-center gap-3">
               <div className="relative">
@@ -46,23 +77,25 @@ export default function WhatsAppTypebotWidget({
             </div>
 
             <div className="flex items-center gap-1">
-              <a
-                href={typebotUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-slate-300 hover:text-white p-1.5 rounded-lg hover:bg-white/10 transition-colors"
-                aria-label="Abrir atendimento em nova aba"
-                title="Abrir em nova aba"
-              >
-                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M14 3h7v7m0-7L10 14m-4-7H4a1 1 0 00-1 1v11a1 1 0 001 1h11a1 1 0 001-1v-2"
-                  />
-                </svg>
-              </a>
+              {typebotUrl && (
+                <a
+                  href={typebotUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-slate-300 hover:text-white p-1.5 rounded-lg hover:bg-white/10 transition-colors"
+                  aria-label="Abrir atendimento em nova aba"
+                  title="Abrir em nova aba"
+                >
+                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M14 3h7v7m0-7L10 14m-4-7H4a1 1 0 00-1 1v11a1 1 0 001 1h11a1 1 0 001-1v-2"
+                    />
+                  </svg>
+                </a>
+              )}
               <button
                 type="button"
                 onClick={() => setIsOpen(false)}
@@ -76,12 +109,13 @@ export default function WhatsAppTypebotWidget({
             </div>
           </div>
 
-          <iframe
-            src={typebotUrl}
-            title="Diagnóstico de Automação SolBotz"
-            className="w-full h-[520px] max-h-[70vh] border-0 bg-[#070E1D] block"
-            allow="clipboard-write"
-          />
+          <div className="w-full h-[520px] max-h-[70vh] bg-[#070E1D]">
+            <Standard
+              typebot={resolvedTypebotId}
+              {...(typebotApiHost ? { apiHost: typebotApiHost } : {})}
+              style={{ width: '100%', height: '100%', display: 'block' }}
+            />
+          </div>
         </div>
       )}
 
@@ -141,7 +175,7 @@ export default function WhatsAppTypebotWidget({
 
       <button
         type="button"
-        onClick={() => setIsOpen(!isOpen)}
+        onClick={toggleWidget}
         className={buttonClasses}
         aria-label="Atendimento via WhatsApp ou Typebot"
       >
