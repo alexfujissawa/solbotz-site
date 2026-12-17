@@ -30,7 +30,7 @@ export default function HeroMockup() {
 
           <div className="flex items-center gap-3">
             <span className="text-[11px] font-medium tracking-wide uppercase px-2 py-0.5 rounded-full bg-blue-500/10 text-blue-400 border border-blue-500/20">
-              SLA CORPORATIVO • LIVE PIPELINE
+              OPERAÇÃO ATIVA • 24/7
             </span>
             <button
               onClick={() => setIsPlaying(!isPlaying)}
@@ -54,35 +54,35 @@ export default function HeroMockup() {
           {/* Workflow Node Graph Preview */}
           <div className="relative z-10 w-full max-w-3xl flex flex-col items-center gap-6">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 w-full">
-              {/* Step 1: Atendimento Contextual */}
+              {/* Step 1 */}
               <div className="p-4 rounded-xl bg-white/[0.03] border border-white/10 backdrop-blur-md flex flex-col gap-2">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-semibold text-blue-400">01. CAPTURA & TRIAGEM</span>
+                  <span className="text-xs font-semibold text-blue-400">01. ATENDIMENTO</span>
                   <span className="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 px-1.5 py-0.5 rounded">24/7 Ativo</span>
                 </div>
-                <div className="text-sm font-medium text-white">Atendimento Imediato</div>
-                <div className="text-xs text-gray-400 font-light">Qualificação e resposta em &lt; 2s sem perda de vendas</div>
+                <div className="text-sm font-medium text-white">Resposta na Hora</div>
+                <div className="text-xs text-gray-400 font-light">Seu cliente atendido em segundos no WhatsApp, sem fila</div>
               </div>
 
-              {/* Step 2: Engenharia de Processos */}
+              {/* Step 2 */}
               <div className="p-4 rounded-xl bg-white/[0.05] border border-blue-500/30 shadow-[0_0_30px_rgba(59,130,246,0.15)] backdrop-blur-md flex flex-col gap-2 relative">
                 <div className="absolute -top-2 -right-2 w-4 h-4 rounded-full bg-blue-500 flex items-center justify-center text-[9px] text-white font-bold">✓</div>
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-semibold text-cyan-400">02. AUTOMAÇÃO</span>
-                  <span className="text-[10px] font-mono text-cyan-400 bg-cyan-500/10 px-1.5 py-0.5 rounded">Processos</span>
+                  <span className="text-[10px] font-mono text-cyan-400 bg-cyan-500/10 px-1.5 py-0.5 rounded">Rotina</span>
                 </div>
-                <div className="text-sm font-medium text-white">Eliminação de Tarefas Manuais</div>
-                <div className="text-xs text-gray-400 font-light">Integração de planilhas, CRM e orçamentos</div>
+                <div className="text-sm font-medium text-white">Fim do Trabalho Manual</div>
+                <div className="text-xs text-gray-400 font-light">Planilhas, agendamentos e orçamentos no automático</div>
               </div>
 
-              {/* Step 3: Governança e Escala */}
+              {/* Step 3 */}
               <div className="p-4 rounded-xl bg-white/[0.03] border border-white/10 backdrop-blur-md flex flex-col gap-2">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-semibold text-purple-400">03. GOVERNANÇA</span>
-                  <span className="text-[10px] font-mono text-purple-400 bg-purple-500/10 px-1.5 py-0.5 rounded">Corporativo</span>
+                  <span className="text-xs font-semibold text-purple-400">03. CRESCIMENTO</span>
+                  <span className="text-[10px] font-mono text-purple-400 bg-purple-500/10 px-1.5 py-0.5 rounded">Escala</span>
                 </div>
-                <div className="text-sm font-medium text-white">Histórico & Padronização</div>
-                <div className="text-xs text-gray-400 font-light">Previsibilidade e segurança para a liderança</div>
+                <div className="text-sm font-medium text-white">Mais Tempo para Vender</div>
+                <div className="text-xs text-gray-400 font-light">Controle total do negócio sem depender só de você</div>
               </div>
             </div>
 
@@ -93,7 +93,7 @@ export default function HeroMockup() {
                 <span className="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
               </span>
               <span className="text-xs text-gray-300 font-mono">
-                Eficiência Operacional: <strong>+300% capacidade de atendimento</strong> • Zero gargalo humano
+                Resultado real: <strong>+3x capacidade de atendimento</strong> • Zero sobrecarga na equipe
               </span>
             </div>
           </div>

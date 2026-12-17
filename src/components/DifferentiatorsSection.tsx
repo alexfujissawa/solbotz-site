@@ -3,9 +3,9 @@ import { motion } from 'framer-motion';
 
 const differentiators = [
   {
-    title: 'Comunicação Contextual (IA)',
-    description: 'Superamos os menus engessados. Criamos experiências onde a IA compreende a intenção do cliente, respondendo com a voz da sua marca.',
-    benefit: 'Atendimento humanizado & inteligente',
+    title: 'IA com a Voz da Sua Marca',
+    description: 'Nada de menus robóticos com "digite 1 ou 2". Nossa IA entende o que o cliente precisa e conversa de forma natural, como um ótimo atendente da sua equipe.',
+    benefit: 'Atendimento humano e inteligente',
     icon: (
       <svg className="w-6 h-6 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.75} d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
@@ -13,9 +13,9 @@ const differentiators = [
     ),
   },
   {
-    title: 'Alta Disponibilidade (SLA)',
-    description: 'Sua operação roda em ambientes de servidores geridos por nós. Estabilidade e segurança de dados para não deixar seu cliente na mão.',
-    benefit: 'Infraestrutura isolada e redundante',
+    title: 'Estabilidade Garantida',
+    description: 'Suas automações rodam em servidores seguros e gerenciados por nós. Tecnologia confiável de grande empresa, acessível para o bolso da pequena e média.',
+    benefit: 'Segurança e estabilidade 24/7',
     icon: (
       <svg className="w-6 h-6 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.75} d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" />
@@ -23,9 +23,9 @@ const differentiators = [
     ),
   },
   {
-    title: 'Monitoramento Ativo',
-    description: 'Identificamos gargalos de infraestrutura preventivamente. Atuamos de forma silenciosa para que sua empresa não pare.',
-    benefit: 'Prevenção de falhas em tempo real',
+    title: 'Suporte Próximo e Preventivo',
+    description: 'Não sumimos depois da entrega. Acompanhamos os fluxos de perto para corrigir qualquer instabilidade antes mesmo que você perceba.',
+    benefit: 'Parceria de longo prazo',
     icon: (
       <svg className="w-6 h-6 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.75} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
@@ -57,9 +57,9 @@ export default function DifferentiatorsSection() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white mb-6 leading-tight"
         >
-          Infraestrutura de nível corporativo <br className="hidden sm:inline" />
+          Você foca no seu cliente. <br className="hidden sm:inline" />
           <span className="bg-clip-text text-transparent bg-gradient-to-r from-emerald-300 via-cyan-300 to-blue-400">
-            para a sua empresa.
+            A gente cuida da tecnologia.
           </span>
         </motion.h2>
 
@@ -70,7 +70,7 @@ export default function DifferentiatorsSection() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-base sm:text-lg text-gray-400 leading-relaxed font-light"
         >
-          Para sustentar o crescimento do seu negócio, você precisa de confiabilidade.
+          Mais do que entregar ferramentas, garantimos que sua empresa se atualize com segurança e confiança.
         </motion.p>
       </div>
 

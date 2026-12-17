@@ -4,9 +4,9 @@ import { motion } from 'framer-motion';
 const steps = [
   {
     step: '01',
-    badge: 'Discovery',
-    title: 'Mapeamento (Discovery)',
-    description: 'Analisamos a fundo a sua rotina atual. Identificamos os pontos de fricção e onde a automação trará o maior retorno financeiro imediato.',
+    badge: 'Diagnóstico',
+    title: 'Raio-X da Rotina',
+    description: 'Entendemos como sua empresa funciona hoje e identificamos onde a IA e a automação vão gerar mais economia de tempo e vendas logo de início.',
     icon: (
       <svg className="w-5 h-5 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.75} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
@@ -15,9 +15,9 @@ const steps = [
   },
   {
     step: '02',
-    badge: 'Design',
-    title: 'Arquitetura da Solução',
-    description: 'Desenhamos fluxos inteligentes e personalizados para a sua regra de negócio, garantindo que a tecnologia se adapte à sua empresa.',
+    badge: 'Projeto',
+    title: 'Desenho da Solução',
+    description: 'Criamos fluxos inteligentes adaptados ao seu jeito de trabalhar, sem forçar sua equipe a mudar tudo do dia para a noite.',
     icon: (
       <svg className="w-5 h-5 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.75} d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z" />
@@ -26,9 +26,9 @@ const steps = [
   },
   {
     step: '03',
-    badge: 'Deploy',
-    title: 'Implementação Tecnológica',
-    description: 'Executamos a transição com impacto zero na sua operação atual, utilizando infraestrutura de ponta, isolada e segura.',
+    badge: 'Entrega',
+    title: 'Implantação Sem Parar o Negócio',
+    description: 'Colocamos tudo para rodar integrado aos seus canais e sistemas atuais, com testes reais antes de ir ao ar.',
     icon: (
       <svg className="w-5 h-5 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.75} d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
@@ -37,9 +37,9 @@ const steps = [
   },
   {
     step: '04',
-    badge: 'Scale',
-    title: 'Monitoramento e Sustentação',
-    description: 'Acompanhamos a performance da sua automação continuamente, garantindo estabilidade corporativa.',
+    badge: 'Evolução',
+    title: 'Acompanhamento Contínuo',
+    description: 'Monitoramos e ajustamos suas automações conforme sua empresa cresce, garantindo que nada fique desatualizado.',
     icon: (
       <svg className="w-5 h-5 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.75} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
@@ -61,7 +61,7 @@ export default function MethodologySection() {
           className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-white/[0.04] text-gray-300 border border-white/10 mb-4 backdrop-blur-md"
         >
           <span className="w-1.5 h-1.5 rounded-full bg-indigo-400"></span>
-          <span>O Processo Consultivo</span>
+          <span>Como Funciona</span>
         </motion.div>
 
         <motion.h2
@@ -71,9 +71,9 @@ export default function MethodologySection() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white mb-6 leading-tight"
         >
-          Como transformamos <br className="hidden sm:inline" />
+          Do papel à prática <br className="hidden sm:inline" />
           <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-300 via-indigo-200 to-white">
-            a sua operação.
+            em 4 passos simples.
           </span>
         </motion.h2>
 
@@ -84,7 +84,7 @@ export default function MethodologySection() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-base sm:text-lg text-gray-400 leading-relaxed font-light"
         >
-          Do mapeamento de gargalos à sustentação contínua: um método testado para entregar eficiência com impacto zero na sua rotina diária.
+          Você não precisa entender de código ou IA. Nós cuidamos de toda a parte técnica para modernizar sua empresa sem atrapalhar sua rotina.
         </motion.p>
       </div>
 

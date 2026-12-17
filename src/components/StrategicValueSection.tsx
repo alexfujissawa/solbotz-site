@@ -4,9 +4,9 @@ import { motion } from 'framer-motion';
 const strategicPillars = [
   {
     pillarNumber: 'Pilar 01',
-    title: 'Aceleração de Vendas',
-    text: 'Triagem e atendimento em tempo real, 24/7. Seu cliente é qualificado e atendido no momento exato em que demonstra intenção de compra.',
-    highlight: 'Zero Lead Frio • Conversão Imediata',
+    title: 'Atendimento Inteligente 24/7',
+    text: 'Uma IA treinada com o jeito da sua empresa responde na hora, tira dúvidas, agenda horários e qualifica novos clientes — de madrugada, no fim de semana ou no horário de pico.',
+    highlight: 'Resposta Imediata • Mais Vendas',
     gradient: 'from-blue-500/20 to-cyan-500/10 border-blue-500/30 text-blue-300',
     icon: (
       <svg className="w-6 h-6 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -16,9 +16,9 @@ const strategicPillars = [
   },
   {
     pillarNumber: 'Pilar 02',
-    title: 'Otimização de Custos',
-    text: 'Automatizamos a transferência de dados e burocracias operacionais. Sua folha de pagamento passa a ser investida em capital intelectual, não em trabalho de máquina.',
-    highlight: 'Eliminação de Tarefas Manuais',
+    title: 'Rotina Sem Trabalho Braçal',
+    text: 'Conectamos WhatsApp, planilhas, CRM e financeiro para que os dados andem sozinhos. Sua equipe deixa de ser digitadora e passa a focar em atender melhor e fechar negócios.',
+    highlight: 'Menos Erros • Mais Produtividade',
     gradient: 'from-indigo-500/20 to-purple-500/10 border-indigo-500/30 text-indigo-300',
     icon: (
       <svg className="w-6 h-6 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -28,9 +28,9 @@ const strategicPillars = [
   },
   {
     pillarNumber: 'Pilar 03',
-    title: 'Governança e Escala',
-    text: 'Histórico centralizado e operação padronizada. Você ganha previsibilidade, segurança de dados e a certeza de que sua empresa roda com excelência.',
-    highlight: 'Previsibilidade & Auditoria Total',
+    title: 'Empresa Pronta para Escalar',
+    text: 'Processos padronizados e histórico organizado em um só lugar. Você ganha clareza do que acontece no negócio e consegue atender 3x mais clientes sem precisar dobrar a equipe.',
+    highlight: 'Crescimento Previsível e Moderno',
     gradient: 'from-cyan-500/20 to-emerald-500/10 border-cyan-500/30 text-cyan-300',
     icon: (
       <svg className="w-6 h-6 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -53,7 +53,7 @@ export default function StrategicValueSection() {
           className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-blue-500/10 text-blue-400 border border-blue-500/20 mb-4 backdrop-blur-md"
         >
           <span className="w-1.5 h-1.5 rounded-full bg-blue-400"></span>
-          <span>O Valor Estratégico</span>
+          <span>A Solução na Prática</span>
         </motion.div>
 
         <motion.h2
@@ -63,9 +63,9 @@ export default function StrategicValueSection() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white mb-6 leading-tight"
         >
-          Engenharia de processos <br className="hidden sm:inline" />
+          Tecnologia de ponta traduzida <br className="hidden sm:inline" />
           <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-400 via-cyan-300 to-indigo-300">
-            aplicada ao seu faturamento.
+            para a realidade do seu negócio.
           </span>
         </motion.h2>
 
@@ -76,7 +76,7 @@ export default function StrategicValueSection() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-base sm:text-lg text-gray-400 leading-relaxed font-light"
         >
-          A SolBotz não entrega "sistemas de mensagens". Nós implementamos infraestruturas autônomas focadas em três pilares de resultados diretos:
+          Não entregamos robôs engessados nem ferramentas complicadas. Atualizamos a operação da sua empresa em três frentes que geram resultado direto:
         </motion.p>
       </div>
 

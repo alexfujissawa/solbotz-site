@@ -3,10 +3,10 @@ import { motion } from 'framer-motion';
 
 const painCards = [
   {
-    badge: 'O Ralo de Oportunidades',
-    title: 'Lentidão no Atendimento',
-    text: 'Leads e clientes sem resposta imediata. Em um mercado competitivo, a demora de poucos minutos no retorno é o suficiente para o seu cliente fechar com a concorrência.',
-    impact: 'Perda silenciosa de receita e leads frios',
+    badge: 'Vendas Perdidas',
+    title: 'Cliente esperando no WhatsApp',
+    text: 'Quem entra em contato quer resposta na hora. Se sua empresa demora alguns minutos para responder, o cliente já está conversando — e fechando — com o concorrente.',
+    impact: 'Orçamentos esfriando todo dia',
     icon: (
       <svg className="w-5 h-5 text-rose-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.75} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -14,10 +14,10 @@ const painCards = [
     ),
   },
   {
-    badge: 'O Desperdício de Talentos',
-    title: 'Processos Manuais e Repetitivos',
-    text: 'Sua equipe dedica horas preciosas copiando dados, preenchendo planilhas e gerando orçamentos manualmente. Um trabalho braçal que gera erros humanos e reduz o tempo focado em vendas.',
-    impact: 'Folha de pagamento gasta em burocracia mecânica',
+    badge: 'Tempo Desperdiçado',
+    title: 'Equipe presa no "copia e cola"',
+    text: 'Horas preciosas gastas preenchendo planilhas, cadastrando pedidos e montando orçamentos na mão. Trabalho repetitivo que gera erros e tira o foco do que dá lucro.',
+    impact: 'Time ocupado, mas faturamento travado',
     icon: (
       <svg className="w-5 h-5 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.75} d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
@@ -25,10 +25,10 @@ const painCards = [
     ),
   },
   {
-    badge: 'O Risco Operacional',
-    title: 'Dependência e Gargalos',
-    text: 'A operação centralizada no celular de poucos colaboradores ou na sua própria presença constante. Se a liderança se ausenta, o ritmo de vendas despenca e o padrão cai.',
-    impact: 'Falta de previsibilidade e impossibilidade de escala',
+    badge: 'Gargalo no Dono',
+    title: 'Tudo depende de você',
+    text: 'A operação gira em torno do seu celular ou de poucos funcionários-chave. Se você se ausenta por um dia, o atendimento cai e o crescimento vira dor de cabeça.',
+    impact: 'Empresa sem padrão para crescer',
     icon: (
       <svg className="w-5 h-5 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.75} d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
@@ -50,7 +50,7 @@ export default function PainSection() {
           className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-rose-500/10 text-rose-300 border border-rose-500/20 mb-4 backdrop-blur-md"
         >
           <span className="w-1.5 h-1.5 rounded-full bg-rose-400 animate-pulse"></span>
-          <span>Diagnóstico de Gargalos</span>
+          <span>Onde o Lucro Escapa</span>
         </motion.div>
 
         <motion.h2
@@ -60,9 +60,9 @@ export default function PainSection() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white mb-6 leading-tight"
         >
-          O custo da ineficiência é silencioso, <br className="hidden sm:inline" />
+          Sua empresa não precisa trabalhar mais horas. <br className="hidden sm:inline" />
           <span className="bg-clip-text text-transparent bg-gradient-to-r from-rose-300 via-orange-300 to-amber-200">
-            mas constante.
+            Precisa parar de perder tempo no manual.
           </span>
         </motion.h2>
 
@@ -73,7 +73,7 @@ export default function PainSection() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-base sm:text-lg text-gray-400 leading-relaxed font-light"
         >
-          Empresas não deixam de crescer apenas pela falta de clientes, mas pela incapacidade de atender a demanda com excelência. Onde sua operação está perdendo rentabilidade hoje?
+          Muitas empresas até têm demanda para crescer, mas travam na própria rotina. Veja se algum desses cenários acontece no seu negócio hoje:
         </motion.p>
       </div>
 

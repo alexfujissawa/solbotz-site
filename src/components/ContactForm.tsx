@@ -5,12 +5,12 @@ import { supabase } from '../lib/supabase';
 const RECIPIENT_EMAIL = 'alex.fujissawa@gmail.com';
 
 const DROPDOWN_OPTIONS = [
-  'Lentidão no atendimento e perda de vendas no WhatsApp',
-  'Excesso de trabalho manual e tarefas repetitivas da equipe',
-  'Falta de integração entre sistemas (dados espalhados)',
-  'Operação excessivamente dependente de mim ou de funcionários chave',
-  'Necessidade de escalar vendas sem aumentar a folha de pagamento',
-  'Outro desafio operacional',
+  'Demora para responder clientes e perda de vendas no WhatsApp',
+  'Muito trabalho manual, planilhas e tarefas repetitivas',
+  'Quero usar IA na minha empresa, mas não sei por onde começar',
+  'Empresa muito dependente de mim ou de poucos funcionários',
+  'Quero vender mais sem precisar contratar mais gente',
+  'Outro desafio no meu negócio',
 ];
 
 interface FormData {
@@ -159,10 +159,10 @@ export default function ContactForm() {
                 </svg>
               </div>
               <h3 className="text-2xl sm:text-3xl font-bold text-white mb-3 tracking-tight">
-                Diagnóstico Solicitado com Sucesso!
+                Pedido Recebido com Sucesso!
               </h3>
               <p className="text-gray-400 max-w-md text-sm sm:text-base leading-relaxed mb-8 font-light">
-                Recebemos suas informações. Nossa equipe de engenharia e consultoria analisará os dados e entrará em contato para apresentar um plano personalizado.
+                Recebemos suas informações. Vamos analisar o seu cenário e entrar em contato pelo WhatsApp com ideias práticas para modernizar sua empresa.
               </p>
               <button
                 onClick={() => {
@@ -191,10 +191,10 @@ export default function ContactForm() {
             >
               <div className="mb-8">
                 <h3 className="text-2xl font-bold text-white tracking-tight mb-2">
-                  Solicitar Diagnóstico Operacional
+                  Receba um Plano de Automação e IA
                 </h3>
                 <p className="text-sm text-gray-400 font-light">
-                  Preencha os dados abaixo para mapearmos seus processos e identificarmos onde recuperar rentabilidade.
+                  Preencha os dados abaixo para conversarmos sobre como atualizar seus processos e aumentar suas vendas.
                 </p>
               </div>
 
@@ -331,11 +331,11 @@ export default function ContactForm() {
                         <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
                         <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
                       </svg>
-                      <span>Processando Diagnóstico...</span>
+                      <span>Enviando...</span>
                     </>
                   ) : (
                     <>
-                      <span>Solicitar Diagnóstico Operacional</span>
+                      <span>Receber plano gratuito</span>
                       <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
                       </svg>
